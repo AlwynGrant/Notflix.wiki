@@ -11,7 +11,7 @@ A comprehensive list of features Notflix currently has to offer. As well as bonu
 ## [Database Schema](https://github.com/AlwynGrant/Notflix/wiki/Database-Schema)
 A breakdown of the database tables and data relationships. 
 
-## [User Stories]()
+## [User Stories](https://github.com/AlwynGrant/Notflix/wiki/User-Stories)
 A detailed deconstruction of desired features from the vantage point of the end-user.
 
 ## [Frontend Routes & wireframes](https://github.com/AlwynGrant/Notflix/wiki/Frontend-Routes-&-Wireframes)
