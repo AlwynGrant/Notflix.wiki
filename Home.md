@@ -17,5 +17,5 @@ A detailed deconstruction of desired features from the vantage point of the end-
 ## [Frontend Routes & wireframes](https://github.com/AlwynGrant/Notflix/wiki/Frontend-Routes-&-Wireframes)
 A breakdown of all routes for the frontend. 
 
-## [API Routes]()
+## [API Routes](https://github.com/AlwynGrant/Notflix/wiki/API-Routes)
 A breakdown of all API routes for the backend.
