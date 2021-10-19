@@ -11,7 +11,7 @@
 * Logged in users can manage their profile(s) by creating, updating or deleting profile(s)
 * Logged in users can toggle a check field to mark their profile as kid friendly, resulting in only kid-friendly movies being rendered. 
 
-## 3. Movies & Genres
+## 3. Movies & Watchlist
 * Logged in users can view movie details from a list of movie card slides before deciding to watch. 
 * Logged in users choose from a varied selection of movies to view.
 * Logged in users can save Movies to their list to access quicker for future reference. 
