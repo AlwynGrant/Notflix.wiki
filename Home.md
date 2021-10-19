@@ -14,7 +14,7 @@ A breakdown of the database tables and data relationships.
 ## [User Stories]()
 A detailed deconstruction of desired features from the vantage point of the end-user.
 
-## [Frontend Routes & wireframes]()
+## [Frontend Routes & wireframes](https://github.com/AlwynGrant/Notflix/wiki/Frontend-Routes-&-Wireframes)
 A breakdown of all routes for the frontend. 
 
 ## [API Routes]()
