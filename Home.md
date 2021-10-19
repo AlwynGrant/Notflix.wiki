@@ -8,7 +8,7 @@ Live site: coming soon!
 ## [Feature List]()
 A comprehensive list of features Notflix currently has to offer. As well as bonus feature(s) to implement in the near future. 
 
-## [Database Schema]()
+## [Database Schema](https://github.com/AlwynGrant/Notflix/wiki/Database-Schema)
 A breakdown of the database tables and data relationships. 
 
 ## [User Stories]()
