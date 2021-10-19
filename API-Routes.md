@@ -20,6 +20,8 @@
  - `GET ("/movies/:movieId")` 
  - `POST ("/movies/:movieId/like")`
  - `POST ("/movies/:movieId/unlike")`
+ - `POST ("/movies/:movieId/add-from-mylist)`
+ - `POST ("/movies/:movieId/remove-from-mylist)`
 
 ## Kids Movies Page
  - `GET ("/kids-movies")` 
