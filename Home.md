@@ -3,7 +3,7 @@
 Notflix is a direct clone of Netflix, a media streaming platform that houses movies from various genres such as action & adventure, eastern/western 
 animation, comedy, documentaries, horror, romance, thrillers, dramas, as well as a sub-series of genres for a younger audience. 
 
-Live site: coming soon! 
+Live site: [Notflix](https://notflix-clone.herokuapp.com) 
 
 ## [Feature List](https://github.com/AlwynGrant/Notflix/wiki/Feature-List)
 A comprehensive list of features Notflix currently has to offer. As well as bonus feature(s) to implement in the near future. 
