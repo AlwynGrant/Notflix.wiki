@@ -15,9 +15,26 @@ As a unregistered user, I want to login with my previously created account so I 
   - upon login, I want to be redirected to the profile page so I can choose a profile.
 
 ***Logout***
-As a Logged In User, I can log out of my account so I can ensure it isn’t used without my permission. 
+As a logged In user, I can log out of my account so I can ensure it isn’t used without my permission. 
   - upon logout, I want to be redirected to the login page so that I have quick accessibility to login again. 
 
+***Profile***
+As a logged in user, I want to choose a list of my profiles so that I can see movies tailored to my profile preferences. 
+As a logged in user, I want to manage my profile(s) by adding a new profile, editing existing profile names, icons, and parental controls, or delete profile(s) so that I can personalize my profile(s).
+
+***Movies***
+As a logged in user, I can browse existing movies by genre so that I can find movies by my preferred taste. 
+As a logged in user, I can click on a movie thumbnail so that I can view the movies details such as the name, year released, maturity ratings, likes, cast, & run time organized on a modal.
+  - Once this modal is open, I want to click on the play button to be redirected to the video player so that I can watch it, control volume, play, pause, playback speed and view-size.
+
+***My List***
+As a logged in user, I want to add or remove movies that I enjoy to my personal profile list so that I can reference these movies faster for future reference. 
+
+***Likes (Bonus)*** 
+As a logged in user, I can like or unlike a movie by clicking the appropriate button(s)
+  - Liking a movie will remove my unlike if I already unliked the movie
+  - Unliking a movie will remove my like if I already liked the movie
+ 
 ## DEVELOPER STORIES
 
 ***DEPLOYMENT***
