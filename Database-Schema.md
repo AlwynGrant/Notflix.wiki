@@ -37,7 +37,7 @@
 | cast      | String(500)        | Not Null                        |
 | run_time     | String(20)         | Not Null                        |
 | rating      | Int        |                      |
-
+| kids      | Boolean        |  default: false                    |
 
 ## Genres
 | Column Name     | Data Type    | Details                         |
