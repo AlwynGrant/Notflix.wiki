@@ -5,7 +5,7 @@ animation, comedy, documentaries, horror, romance, thrillers, dramas, as well as
 
 Live site: coming soon! 
 
-## [Feature List]()
+## [Feature List](https://github.com/AlwynGrant/Notflix/wiki/Feature-List)
 A comprehensive list of features Notflix currently has to offer. As well as bonus feature(s) to implement in the near future. 
 
 ## [Database Schema](https://github.com/AlwynGrant/Notflix/wiki/Database-Schema)
