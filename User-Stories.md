@@ -42,25 +42,26 @@ As a logged in user, I can like or unlike a movie by clicking the appropriate bu
  
 ## DEVELOPER STORIES
 
-***DEPLOYMENT***
+***Deployment***
 
 - As a Developer, I want to deploy my starter app to Heroku so that I can make sure I can deploy changes consistently. 
 
-***ABOUT LINKS***
+***About links***
 
 - As a Developer, I want to display links to my GitHub and LinkedIn profiles so that prospective hiring managers can learn more about me after looking at my project. 
 
-***ERROR HANDLING***
+***Error handling***
 
 - As a Developer, I want to validate the LogIn/Signup forms being submitted so my users have a good experience when using my application. 
+- As a Developer, I want to validate the profile edit forms being submitted so that my users have a good experience when using my application.
 
 ## PROJECT MANAGER STORIES
 
-***README***
+***Read me file***
 
 - As a Project Manager, I want to see a completed Readme file so that I can understand more about your project. 
 
-***FAVICON***
+***Favicon***
 
 - As a Project Manager, I want to see an updated favicon so that I can easily identify your application in a list of tabs. 
 
