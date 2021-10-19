@@ -16,7 +16,7 @@
 | Column Name     | Data Type    | Details                         |
 |-----------------|--------------|---------------------------------|
 | id             | Int          | Not Null, Primary               |
-| user_id      | Int          | Not Null, (FK: references Users.id) |
+| user_id      | Int          | Not Null, (FK: references `Users.id`) |
 | username        | String(50)          | Not Null |
 | profile_img      | String(1000)         |                      |
 | kids     | Boolean         | default: false                      |
